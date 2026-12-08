@@ -67,7 +67,7 @@ structure; individual implementations may evolve over time.*
 2.  Clone this repository:
 
     ``` bash
-    git clone https://github.com/YOUR-USERNAME/pyverse.git
+    git clone https://github.com/AdarshDev018/pyverse.git
     ```
 
 3.  Open the project folder in VS Code or your preferred editor.
